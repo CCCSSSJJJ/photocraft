@@ -1,40 +1,34 @@
 ---
-title: Select part of an image and mask it
-description: Make a selection with the marquee tools or Select Subject, soften its edge, and turn it into a layer mask in PhotoCraft.
+title: 选中图像局部并添加蒙版
+description: 在 PhotoCraft 中用选框工具或“选择主体”建立选区，柔化边缘，并转为图层蒙版。
 order: 30
 verified: 0.8.2
 ---
 
-Pick a selection tool, drag around the area, then choose **Layer › Layer Mask › Reveal Selection** to show only that area. A mask hides part of a layer without erasing any pixels.
+选择某个选区工具，在区域周围拖动，然后选择 **图层 › 图层蒙版 › 显示选区**，即可只显示该区域。蒙版可隐藏图层的一部分，而不会擦除任何像素。
 
-## Make a selection
+## 建立选区
 
-Use one of these:
+可使用：
 
-- **Elliptical Marquee Tool** or **Rectangular Marquee Tool** for simple shapes. Drag on the canvas.
-- **Quick Selection Tool**, **Magic Wand Tool** or **Lasso Tool** to follow the edges of an object.
-- **Select › Subject** to let PhotoCraft pick the main subject. The **Quick Selection Tool** and **Object Selection Tool** also have a **Select Subject** button in the options bar. If nothing is found, PhotoCraft says "No subject found" and suggests the Object Selection or Lasso tool.
+- **椭圆选框工具** 或 **矩形选框工具** 做简单形状，在画布上拖动即可。
+- **快速选择工具**、**魔棒工具** 或 **套索工具** 跟随对象边缘。
+- **选择 › 主体** 让 PhotoCraft 选出主要对象。**快速选择工具** 与 **对象选择工具** 的选项栏也有 **选择主体** 按钮。若未找到主体，PhotoCraft 会提示 “未找到主体”，并建议改用对象选择或套索工具。
 
-Smart selection runs on your computer. It needs no account and no cloud.
+智能选区在本地运行，无需账号，也无需云端。
 
-## Adjust the selection
+## 调整选区
 
-- **Select › Inverse** swaps the selected and unselected areas.
-- **Select › Modify** has **Border…**, **Smooth…**, **Expand…**, **Contract…** and **Feather…**. Feather softens the edge.
-- **Select › Select and Mask…** refines an edge, for example around hair.
-- **Select › Deselect** removes the selection. **Select › Reselect** brings back the last one.
+- **选择 › 反相** 交换已选与未选区域。
+- **选择 › 修改** 提供 **边界…**、**平滑…**、**扩展…**、**收缩…** 与 **羽化…**。羽化可柔化边缘。
+- **选择 › 选择并遮住…** 可细化边缘（例如头发周围）。
 
-## Turn the selection into a mask
+## 转为图层蒙版
 
-1. Click the layer you want to mask in the **Layers** panel.
-2. Choose **Layer › Layer Mask › Reveal Selection** to show only the selected area, or **Hide Selection** to hide it.
+选区就绪后：
 
-To start with the whole layer visible or hidden and paint the mask yourself, use **Layer › Layer Mask › Reveal All** or **Hide All**.
+1. 在 **图层** 面板中选择目标图层。
+2. 选择 **图层 › 图层蒙版 › 显示选区**。选区内的内容保持可见，选区外被蒙版隐藏。
+3. 在蒙版缩览图上用黑色绘画可继续隐藏；用白色绘画可重新显示。
 
-## Remove or apply a mask
-
-- **Layer › Layer Mask › Delete** removes the mask.
-- **Layer › Layer Mask › Apply** applies the mask to the layer's pixels.
-- **Layer › Layer Mask › Disable** (or **Enable**) switches the mask off and on.
-
-To limit a color adjustment to the selection, see [Adjust colors without changing your pixels](adjust-colors-with-adjustment-layers.md).
+也可用 **图层 › 矢量蒙版 › 当前路径** 从路径创建矢量蒙版。

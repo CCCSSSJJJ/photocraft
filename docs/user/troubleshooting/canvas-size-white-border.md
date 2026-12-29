@@ -1,32 +1,32 @@
 ---
-title: Canvas Size added a white border around my photo
-description: Why Image > Canvas Size fills the new canvas with white around a photo, and how to extend the canvas with transparency instead.
+title: 画布大小在照片四周加了白边
+description: 为何“图像 › 画布大小”会在照片周围用白色填充新画布，以及如何改为以透明扩展画布。
 order: 25
 verified: 0.11.1
 ---
 
-The photo did not change size. **Image** ▸ **Canvas Size…** only moves the layers; the new canvas area is filled with the **Canvas extension color**, which defaults to **Background** — your background color, usually white. Choose **Transparent** there to add empty canvas instead.
+照片本身没有变大。**图像** ▸ **画布大小…** 只移动图层；新增画布区域由 **画布扩展颜色** 填充，默认是 **背景**——即你的背景色，通常为白色。在那里选择 **透明** 即可添加空白画布。
 
-## Symptoms
+## 现象
 
-- You open a photo, choose **Image** ▸ **Canvas Size…**, make the canvas larger and click **OK**.
-- The photo's layer now has a white or background-colored border, so the layer looks resized or padded.
-- The photo content itself keeps its size and position.
+- 打开照片，选择 **图像** ▸ **画布大小…**，加大画布后点击 **确定**。
+- 照片图层四周出现白色或背景色边框，看起来像被缩放或加垫。
+- 照片内容本身的尺寸与位置不变。
 
-## Fix
+## 解决办法
 
-1. Choose **Image** ▸ **Canvas Size…** again.
-2. Set **Canvas extension color:** to **Transparent**.
-3. Enter the canvas size you want and click **OK**.
+1. 再次选择 **图像** ▸ **画布大小…**。
+2. 将 **画布扩展颜色：** 设为 **透明**。
+3. 输入所需画布大小并点击 **确定**。
 
-The new area is now empty. If you also want to change the photo's size, use **Image** ▸ **Image Size…**; that scales the image pixels.
+新区域现在为空。若还要改变照片尺寸，请用 **图像** ▸ **图像大小…**；那会缩放图像像素。
 
-## Why this happens
+## 原因
 
-An opened JPEG or another fully opaque image becomes a locked **Background** layer, as in Photoshop. A Background layer cannot contain transparent pixels, so when the canvas grows, PhotoCraft fills the new area with the canvas extension color. **Background** is the default, so the border takes your background color — white until you change it. Layers that are not the Background are only moved and keep transparency.
+打开的 JPEG 或其他完全不透明图像会变成锁定的 **背景** 图层，与 Photoshop 相同。背景图层不能包含透明像素，因此画布变大时，PhotoCraft 用画布扩展颜色填充新区域。默认是 **背景**，所以边框取你的背景色——在更改前通常是白色。非背景图层只会被移动并保留透明度。
 
-Canvas Size never scales layer pixels: it moves them by the **Anchor:** you choose. Scaling is **Image** ▸ **Image Size…**'s job.
+画布大小从不缩放图层像素：它按你选择的 **锚点：** 移动它们。缩放属于 **图像** ▸ **图像大小…**。
 
-## Still stuck?
+## 仍无法解决？
 
-If the photo itself is scaled or cropped, or the border appears with **Transparent** selected, report it in the [issue tracker](https://github.com/storytold/photocraft/issues) with your version from **Help** ▸ **System Info…** and a screenshot of the Canvas Size settings.
+若照片本身被缩放或裁切，或在选择 **透明** 后仍出现边框，请到 [议题跟踪器](https://github.com/storytold/photocraft/issues) 报告，并附上 **帮助** ▸ **系统信息…** 中的版本以及画布大小设置的截图。

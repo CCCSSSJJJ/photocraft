@@ -207,11 +207,11 @@ fn harness_with_services(services: Services) -> egui_kittest::Harness<'static, B
     harness
 }
 
-/// Auto draws the detected system language on first launch while keeping the Auto preference; no or
-/// unsupported system languages draw English. Which language a tag picks is plain logic, checked for
+/// Default interface language is Simplified Chinese. Choosing Auto still follows the system locale
+/// (unsupported tags fall back to English). Which language a tag picks is plain logic, checked for
 /// every case; drawing differs only by script, so one app each draws Latin, CJK and Cyrillic.
 #[test]
-fn first_launch_renders_the_system_language_without_overwriting_auto() {
+fn first_launch_defaults_to_zh_hans_and_auto_follows_the_system() {
     if !needs_catalogs() {
         return;
     }
@@ -236,14 +236,24 @@ fn first_launch_renders_the_system_language_without_overwriting_auto() {
     for (tags, code) in cases {
         assert_eq!(with_system_tags(tags, || Lang::from_pref("auto")), lang(code), "{tags:?}");
     }
+    // Fresh prefs default to zh-hans.
+    with_language(Lang::EN, || {
+        let h = harness();
+        assert_eq!(h.state().session.prefs().interface.language, "zh-hans");
+        assert_eq!(current(), lang("zh-hans"));
+        assert!(drawn_text(&h).iter().any(|text| text.starts_with(&file_title(lang("zh-hans")))), "default menu is zh-hans");
+    });
+    // Auto still follows the system when chosen.
     let drawn: [(&[&str], &str); 3] = [(&["fr-CA"], "fr"), (&["ja-JP"], "ja"), (&["ru-RU"], "ru")];
     for (tags, code) in drawn {
         with_system_tags(tags, || {
             with_language(Lang::EN, || {
-                let h = harness();
+                let mut h = harness();
+                h.state_mut().run("prefs.set", json!({"path": "interface.language", "value": "auto"})).expect("choose Auto");
+                h.step();
                 assert_eq!(h.state().session.prefs().interface.language, "auto");
                 assert_eq!(current(), lang(code), "{tags:?}");
-                assert!(drawn_text(&h).iter().any(|text| text.starts_with(&file_title(lang(code)))), "first-launch menu: {tags:?}");
+                assert!(drawn_text(&h).iter().any(|text| text.starts_with(&file_title(lang(code)))), "Auto menu: {tags:?}");
             });
         });
     }
@@ -375,13 +385,13 @@ fn preferences_preview_does_not_commit_until_applied_and_survives_reload() {
         assert!(text.iter().any(|text| text == tr(fr, "Cancel")), "the window buttons must preview the language too");
         assert!(text.iter().any(|text| text == tr(fr, "OK")), "OK must use the draft language without committing it");
         assert!(text.iter().any(|text| text == "File"), "the main window keeps its committed language");
-        assert_eq!(h.state().session.prefs().interface.language, "auto");
+        assert_eq!(h.state().session.prefs().interface.language, "zh-hans");
         assert_eq!(current(), Lang::EN, "preview must not leak to the main window");
         // Cancel drops the draft and the preview.
         h.get_by_label(tr(fr, "Cancel")).click();
         h.run_steps(3);
         assert!(!window_open(h.state()));
-        assert_eq!(h.state().session.prefs().interface.language, "auto");
+        assert_eq!(h.state().session.prefs().interface.language, "zh-hans");
         assert_eq!(current(), Lang::EN);
         open_preferences(h.state_mut(), "interface");
         assert!(set_draft(h.state_mut(), "interface.language", PrefValue::Choice("ko".into())));

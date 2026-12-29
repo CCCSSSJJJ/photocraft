@@ -1,28 +1,21 @@
 ---
-title: Paint on a Smart Object
-description: Why painting tools and the Classic gradient can't change a Smart Object's pixels in PhotoCraft, and three ways to paint on one anyway.
+title: 在智能对象上绘画
+description: 为何绘画工具不能直接改智能对象的像素，以及两种仍可在其上绘画的方法。
 order: 60
 ---
 
-A Smart Object keeps its original contents, so painting tools can't change its pixels directly. Edit its contents, paint on a new layer above it, or rasterize it.
+智能对象保留可编辑内容，因此绘画工具不能直接改其像素。可在其上方的新图层上绘画，或先栅格化。
 
-The Brush and most other painting tools ask whether to rasterize the Smart Object first. The Remove tool doesn't ask: it puts its fill on a new layer above the Smart Object. The Classic gradient shows "Could not use the gradient tool because the smart object is not directly editable." and changes nothing; **Learn More** in that message opens this page.
+画笔、橡皮擦与多数其他绘画工具会询问是否先栅格化智能对象；该询问中的 **了解更多** 会打开本页。
 
-## Edit the contents
+## 在其上方的新图层上绘画
 
-1. Click the Smart Object in the **Layers** panel.
-2. Choose **Layer › Smart Objects › Edit Contents**. The contents open as a document of their own.
-3. Paint or apply the gradient there.
-4. Choose **File › Save**. The Smart Object updates with your changes, and stays a Smart Object.
+1. 在 **图层** 面板中点击智能对象。
+2. 选择 **图层 › 新建 › 图层…** 并确认。新图层会紧挨在智能对象上方。
+3. 在新图层上绘画。
 
-## Paint on a new layer above it
+若要让绘画限制在智能对象轮廓内，选中新图层后选择 **图层 › 创建剪贴蒙版**。
 
-1. Click the Smart Object in the **Layers** panel.
-2. Choose **Layer › New › Layer…** and confirm. The new layer sits directly above the Smart Object.
-3. Paint on the new layer.
+## 栅格化
 
-To keep the paint inside the Smart Object's shape, choose **Layer › Create Clipping Mask** with the new layer selected.
-
-## Rasterize it
-
-Choose **Layer › Rasterize › Smart Object**. The layer becomes a normal pixel layer that every tool can paint on, but **Edit Contents** is no longer available for it.
+选择 **图层 › 栅格化 › 智能对象**。该图层变为普通像素图层，所有工具都可在其上绘画，但不再提供 **编辑内容**。

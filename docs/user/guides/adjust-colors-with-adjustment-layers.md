@@ -1,31 +1,31 @@
 ---
-title: Adjust colors without changing your pixels
-description: Add a Curves, Levels or other adjustment layer in PhotoCraft so you can change or switch it off later.
+title: 用不改动像素的方式调整颜色
+description: 在 PhotoCraft 中添加曲线、色阶或其他调整图层，以便之后修改或关闭。
 order: 20
 verified: 0.23.1
 ---
 
-Use **Layer › New Adjustment Layer** and pick an adjustment. The change sits on its own layer above your image, so your original pixels stay as they were and you can edit or hide the adjustment later.
+使用 **图层 › 新建调整图层** 并选择一种调整。更改位于图像上方的独立图层上，原始像素保持不变，之后仍可编辑或隐藏该调整。
 
-## Add an adjustment layer
+## 添加调整图层
 
-1. Open your image and click the layer the adjustment should sit above in the **Layers** panel.
-2. Choose **Layer › New Adjustment Layer**, then an adjustment such as **Curves…**, **Levels…**, **Vibrance…** or **Hue/Saturation…**.
-3. Change the settings in the **Properties** panel, which shows the settings of the new layer.
+1. 打开图像，并在 **图层** 面板中点击调整应位于其上的图层。
+2. 选择 **图层 › 新建调整图层**，再选 **曲线…**、**色阶…**、**自然饱和度…** 或 **色相/饱和度…** 等。
+3. 在 **属性** 面板中更改设置；该面板显示新图层的参数。
 
-The fill and adjustment button at the bottom of **Layers** offers the same choices.
+**图层** 面板底部的填充与调整按钮提供相同选项。
 
-The adjustments in the menu are **Brightness/Contrast**, **Levels**, **Curves**, **Exposure**, **Vibrance**, **Hue/Saturation**, **Color Balance**, **Black & White**, **Photo Filter**, **Channel Mixer**, **Color Lookup**, **Invert**, **Posterize**, **Threshold**, **Gradient Map** and **Selective Color**.
+菜单中的调整包括：**亮度/对比度**、**色阶**、**曲线**、**曝光度**、**自然饱和度**、**色相/饱和度**、**色彩平衡**、**黑白**、**照片滤镜**、**通道混合器**、**颜色查找**、**反相**、**色调分离**、**阈值**、**渐变映射** 与 **可选颜色**。
 
-## Limit it to one area
+## 限制到某一区域
 
-1. Select the area first, for example with the **Elliptical Marquee Tool**. See [Select part of an image and mask it](select-and-mask.md).
-2. Add the adjustment layer as above. PhotoCraft uses the selection as the new layer’s mask, so the adjustment affects only that area.
+1. 先建立选区，例如用 **椭圆选框工具**。参见 [选中图像局部并添加蒙版](select-and-mask.md)。
+2. 按上文添加调整图层。PhotoCraft 会把选区用作新图层的蒙版，因此调整只影响该区域。
 
-## Change it later
+## 稍后修改
 
-Click the adjustment thumbnail in **Layers**, then edit its settings in **Properties**. Every step you take is also listed in the **History** panel.
+在 **图层** 中点击调整缩览图，然后在 **属性** 中编辑设置。每一步也会列在 **历史记录** 面板中。
 
-## Apply an adjustment straight to the pixels
+## 直接作用于像素
 
-To adjust a pixel layer directly, use **Image › Adjustments**, for example **Image › Adjustments › Curves…**. On a Smart Object, supported adjustments appear as Smart Filters.
+若要直接调整像素图层，使用 **图像 › 调整**，例如 **图像 › 调整 › 曲线…**。在智能对象上，受支持的调整会显示为智能滤镜。

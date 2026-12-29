@@ -1,10 +1,10 @@
 ---
-title: FAQ
-description: Short answers about PhotoCraft's price, Photoshop files and how it compares with Photoshop.
+title: 常见问题
+description: 关于 PhotoCraft 是否免费、能否打开 Photoshop 文件，以及与 Photoshop 对比的简要回答。
 order: 40
 verified: 0.8.2
 ---
 
-- [Is PhotoCraft free?](is-photocraft-free.md)
-- [Can PhotoCraft open my Photoshop files?](open-photoshop-files.md)
-- [Can PhotoCraft replace Photoshop?](replace-photoshop.md)
+- [PhotoCraft 免费吗？](is-photocraft-free.md)
+- [PhotoCraft 能打开我的 Photoshop 文件吗？](open-photoshop-files.md)
+- [PhotoCraft 能否替代 Photoshop？](replace-photoshop.md)

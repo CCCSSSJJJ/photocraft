@@ -1,29 +1,29 @@
 ---
-title: The Windows taskbar turns black when PhotoCraft is maximized
-description: On Windows 11, PhotoCraft 0.7.0 can turn the taskbar black or hide it when maximized. PhotoCraft 0.8.2 fixes this; update.
+title: 最大化 PhotoCraft 时 Windows 任务栏变黑
+description: 在 Windows 11 上，PhotoCraft 0.7.0 最大化时可能使任务栏变黑或隐藏。0.8.2 已修复；请更新。
 order: 10
 verified: 0.8.2
 ---
 
-Update PhotoCraft. Version 0.7.0 on Windows 11 could turn the taskbar black or hide it while the window was maximized. PhotoCraft 0.8.2 includes the fix.
+请更新 PhotoCraft。在 Windows 11 上，0.7.0 在窗口最大化时可能使任务栏变黑或隐藏。PhotoCraft 0.8.2 已包含修复。
 
-## Symptoms
+## 现象
 
-- You maximize the PhotoCraft window, or switch it to full screen, and the Windows taskbar turns completely black or is hidden.
-- After you resize the window and maximize it again, a black bar the height of the taskbar stays at the bottom of the screen.
+- 最大化 PhotoCraft 窗口，或切换到全屏后，Windows 任务栏完全变黑或被隐藏。
+- 调整窗口大小后再次最大化，屏幕底部仍留下与任务栏同高的黑条。
 
-## Fix
+## 解决办法
 
-1. Check your version with **Help › System Info…**, which starts with "PhotoCraft" and the version.
-2. If it is older than 0.8.2, download the [latest release](https://github.com/storytold/photocraft/releases/latest) or update with [ArtCraft Launcher](https://getartcraft.com/docs/craft-launcher). See [Install PhotoCraft](../getting-started/install.md).
-3. Start PhotoCraft again and maximize the window.
+1. 用 **帮助 › 系统信息…** 查看版本，开头为 “PhotoCraft” 与版本号。
+2. 若低于 0.8.2，下载 [最新发布](https://github.com/storytold/photocraft/releases/latest) 或用 [ArtCraft Launcher](https://getartcraft.com/docs/craft-launcher) 更新。参见 [安装 PhotoCraft](../getting-started/install.md)。
+3. 重新启动 PhotoCraft 并最大化窗口。
 
-A user who saw the black taskbar on 0.7.0 confirmed that it is gone in 0.8.2 ([issue 3864](https://github.com/storytold/photocraft/issues/3864)).
+曾在 0.7.0 看到黑任务栏的用户确认 0.8.2 中已消失（[议题 3864](https://github.com/storytold/photocraft/issues/3864)）。
 
-## Why this happens
+## 原因
 
-PhotoCraft draws its own title bar. When such a window was maximized, Windows sized it to cover the whole screen, taskbar included, took it for a full-screen app and dropped the taskbar's background. The fix keeps a maximized PhotoCraft window clear of the taskbar ([issue 3144](https://github.com/storytold/photocraft/issues/3144), [pull request 3308](https://github.com/storytold/photocraft/pull/3308)).
+PhotoCraft 绘制自己的标题栏。此类窗口最大化时，Windows 会把它尺寸设为覆盖含任务栏的整屏，当作全屏应用并去掉任务栏背景。修复后，最大化的 PhotoCraft 窗口会避开任务栏（[议题 3144](https://github.com/storytold/photocraft/issues/3144)，[拉取请求 3308](https://github.com/storytold/photocraft/pull/3308)）。
 
-## Still stuck?
+## 仍无法解决？
 
-If you still see it on 0.8.2, add your Windows version and PhotoCraft version to [issue 3864](https://github.com/storytold/photocraft/issues/3864), or ask in [Discord](https://discord.gg/artcraft). As a test, you can switch on **System title bar** under **Edit › Preferences › Interface…**, click **Apply** and restart PhotoCraft; Windows then draws the title bar. See [Get help with a problem](get-help.md) for what to include.
+若在 0.8.2 上仍出现，请把 Windows 版本与 PhotoCraft 版本补充到 [议题 3864](https://github.com/storytold/photocraft/issues/3864)，或在 [Discord](https://discord.gg/artcraft) 询问。也可作为测试，在 **编辑 › 偏好设置 › 界面…** 中开启 **系统标题栏**，点击 **应用** 并重启 PhotoCraft，改由 Windows 绘制标题栏。应包含的信息见 [遇到问题时如何求助](get-help.md)。

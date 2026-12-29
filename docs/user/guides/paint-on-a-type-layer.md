@@ -1,23 +1,23 @@
 ---
-title: Paint on a type layer
-description: Why painting tools can't change the pixels of a type layer in PhotoCraft, and two ways to paint on your text anyway.
+title: 在文字图层上绘画
+description: 为何绘画工具不能直接改文字图层的像素，以及两种仍可在文字上绘画的方法。
 order: 70
 ---
 
-A type layer keeps its text editable, so painting tools can't change its pixels directly. Paint on a new layer above it, or rasterize it.
+文字图层保持文字可编辑，因此绘画工具不能直接改其像素。可在其上方的新图层上绘画，或先栅格化。
 
-The Brush, the Eraser and most other painting tools ask whether to rasterize the type first; **Learn More** in that question opens this page. The Remove tool does nothing on a type layer. The Classic gradient shows "Could not use the gradient tool because the pixels in a type layer cannot be edited without first rasterizing the layer." and changes nothing.
+画笔、橡皮擦与多数其他绘画工具会询问是否先栅格化文字；该询问中的 **了解更多** 会打开本页。清除工具在文字图层上无效。经典渐变会提示 “无法使用渐变工具，因为在未先栅格化的情况下无法编辑文字图层中的像素。” 且不会改动任何内容。
 
-## Paint on a new layer above it
+## 在其上方的新图层上绘画
 
-1. Click the type layer in the **Layers** panel.
-2. Choose **Layer › New › Layer…** and confirm. The new layer sits directly above the type layer.
-3. Paint on the new layer. The text below stays editable.
+1. 在 **图层** 面板中点击文字图层。
+2. 选择 **图层 › 新建 › 图层…** 并确认。新图层会紧挨在文字图层上方。
+3. 在新图层上绘画。下方文字仍可编辑。
 
-To keep the paint inside the letters, choose **Layer › Create Clipping Mask** with the new layer selected.
+若要让绘画限制在字形内，选中新图层后选择 **图层 › 创建剪贴蒙版**。
 
-To hide parts of the text without losing it, add a layer mask to the type layer and paint on the mask with black.
+若要隐藏部分文字又不丢失内容，可为文字图层添加图层蒙版，并用黑色在蒙版上绘画。
 
-## Rasterize it
+## 栅格化
 
-Choose **Layer › Rasterize › Type**, or click **OK** in the question. The layer becomes a normal pixel layer that every tool can paint on, but you can no longer edit its text.
+选择 **图层 › 栅格化 › 文字**，或在询问中点击 **确定**。该图层变为普通像素图层，所有工具都可在其上绘画，但无法再编辑其文字。

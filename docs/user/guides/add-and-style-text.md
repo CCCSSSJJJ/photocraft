@@ -1,36 +1,36 @@
 ---
-title: Add and style text
-description: Add point or paragraph text with the Horizontal Type Tool in PhotoCraft, then give it a drop shadow or glow.
+title: 添加并设置文字样式
+description: 在 PhotoCraft 中用横排文字工具添加点文字或段落文字，并添加投影或外发光。
 order: 40
 verified: 0.8.2
 ---
 
-Pick the **Horizontal Type Tool** (shortcut `T`), click on the canvas for a line of text or drag for a text box, and type. Text stays editable, so you can change the words and the style later.
+选择 **横排文字工具**（快捷键 `T`），在画布上单击输入一行文字，或拖出文本框，然后输入。文字保持可编辑，之后仍可改字与样式。
 
-## Add text
+## 添加文字
 
-1. Choose the **Horizontal Type Tool** in the toolbox, or press `T`.
-2. Click the canvas to start a line of text (point text), or drag a rectangle to start a block of text (paragraph text).
-3. Type. The text is edited right on the canvas.
-4. Set the font, size, leading, tracking, alignment and color with the character and paragraph controls. Each typing session is one **Edit Type** step in the **History** panel.
+1. 在工具箱中选择 **横排文字工具**，或按 `T`。
+2. 单击画布开始一行文字（点文字），或拖出矩形开始文本块（段落文字）。
+3. 输入。文字直接在画布上编辑。
+4. 用字符与段落控件设置字体、大小、行距、字距、对齐与颜色。每次输入会话在 **历史记录** 中对应一步 **编辑文字**。
 
-To switch between the two kinds later, use **Type › Convert to Paragraph Text** or **Type › Convert to Point Text**.
+若要在两种类型间切换，使用 **文字 › 转换为段落文字** 或 **文字 › 转换为点文字**。
 
-## Edit the text later
+## 稍后编辑文字
 
-Pick the **Horizontal Type Tool** and click the text on the canvas. Text from a PSD that was made in Photoshop stays editable too. If PSD text jumps when you start editing it, update to 0.8.2; see [Text moves when I start editing a PSD text layer](../troubleshooting/text-moves-when-editing.md).
+选择 **横排文字工具** 并点击画布上的文字。在 Photoshop 中制作的 PSD 文字同样可编辑。若开始编辑时 PSD 文字跳动，请更新到 0.8.2；参见 [开始编辑 PSD 文字图层时文字会移动](../troubleshooting/text-moves-when-editing.md)。
 
-To start new text on top of an existing text layer instead of editing it, hold `Shift` while you click.
+若要在现有文字图层上新建文字而不是编辑它，按住 `Shift` 再单击。
 
-## Add a layer style
+## 添加图层样式
 
-1. Click the text layer in the **Layers** panel.
-2. Choose **Layer › Layer Style**, then an effect such as **Drop Shadow…**, **Outer Glow…**, **Stroke…** or **Bevel & Emboss…**. The **Layer Style** dialog opens.
-3. Adjust the effect and confirm.
+1. 在 **图层** 面板中点击文字图层。
+2. 选择 **图层 › 图层样式**，再选 **投影…**、**外发光…**、**描边…** 或 **斜面和浮雕…** 等效果。将打开 **图层样式** 对话框。
+3. 调整效果并确认。
 
-The other effects in the menu are **Inner Shadow…**, **Inner Glow…**, **Satin…**, **Color Overlay…**, **Gradient Overlay…** and **Pattern Overlay…**. **Layer › Layer Style** also has **Copy Layer Style** and **Paste Layer Style** to reuse a style on another layer, and **Hide All Effects**.
+菜单中的其他效果还有 **内阴影…**、**内发光…**、**光泽…**、**颜色叠加…**、**渐变叠加…** 与 **图案叠加…**。**图层 › 图层样式** 还提供 **拷贝图层样式** 与 **粘贴图层样式** 以便复用到其他图层，以及 **隐藏全部效果**。
 
-## Turn text into shapes or pixels
+## 将文字转为形状或像素
 
-- **Type › Convert to Shape** makes vector shapes from the letters.
-- **Type › Rasterize Type Layer** turns the text into pixels. After that you can no longer edit the words.
+- **文字 › 转换为形状** 将字母变为矢量形状。
+- **文字 › 栅格化文字图层** 将文字转为像素。之后无法再编辑文字内容。

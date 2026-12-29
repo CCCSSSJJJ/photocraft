@@ -1,38 +1,38 @@
 ---
-title: Export an image
-description: Export a PNG, JPG, WebP, TIFF or TGA from PhotoCraft with a preview, a size estimate and a scale.
+title: 导出图像
+description: 从 PhotoCraft 导出 PNG、JPG、WebP、TIFF 或 TGA，并带有预览、大小估计与缩放。
 order: 50
 verified: 0.8.2
 ---
 
-Choose **File › Export › Export As…**, set the format, and click **Export**. The dialog shows a preview and an estimate of the file size before you save. Your layered document is not changed.
+选择 **文件 › 导出 › 导出为…**，设置格式后点击 **导出**。对话框在保存前会显示预览与文件大小估计。带图层的文档本身不会被改动。
 
-## Export with settings
+## 按设置导出
 
-1. Choose **File › Export › Export As…**.
-2. Under **File Settings**, pick a **Format**: **PNG**, **JPG**, **WebP**, **TIFF** or **TGA**.
-3. Set the options for that format:
-   - **JPG** and lossy **WebP** have a **Quality** slider from 1 to 100.
-   - **WebP** also has a **Lossless** checkbox.
-   - **TGA** has **Resolution**: **Auto**, **24 bits/pixel** or **32 bits/pixel**.
-   - **Transparency** keeps transparent areas. JPG has no transparency, so this checkbox is not shown for JPG and the image is flattened.
-   - **Metadata** is **None** or **All**.
-4. Under **Image Size**, set **Scale** in percent. The size in pixels shows below it.
-5. Check the preview on the right. The line under it shows the format and the estimated file size.
-6. Click **Export**, then choose a name and a place for the file.
+1. 选择 **文件 › 导出 › 导出为…**。
+2. 在 **文件设置** 下选择 **格式**：**PNG**、**JPG**、**WebP**、**TIFF** 或 **TGA**。
+3. 设置该格式的选项：
+   - **JPG** 与有损 **WebP** 有 1 到 100 的 **质量** 滑块。
+   - **WebP** 还有 **无损** 复选框。
+   - **TGA** 有 **分辨率**：**自动**、**24 位/像素** 或 **32 位/像素**。
+   - **透明度** 保留透明区域。JPG 无透明度，因此不显示该复选框，图像会被拼合。
+   - **元数据** 为 **无** 或 **全部**。
+4. 在 **图像大小** 下以百分比设置 **缩放**。下方会显示像素尺寸。
+5. 查看右侧预览。其下方一行显示格式与估计文件大小。
+6. 点击 **导出**，再选择文件名与位置。
 
-PhotoCraft shows "Exported" with the file path and size in the status bar when it is done.
+完成后，状态栏会显示带文件路径与大小的“已导出”。
 
-## Export in one step
+## 一步导出
 
-**File › Export › Quick Export as PNG** exports without asking about settings. It uses the format, quality, metadata and location you set in **File › Export › Export Preferences…**.
+**文件 › 导出 › 快速导出为 PNG** 不询问设置即导出。它使用 **文件 › 导出 › 导出偏好设置…** 中设定的格式、质量、元数据与位置。
 
-## Export layers
+## 导出图层
 
-Choose **Layer › Export As…** (or **Layer › Quick Export as PNG**) to export only the active layer.
+选择 **图层 › 导出为…**（或 **图层 › 快速导出为 PNG**）可只导出当前图层。
 
-With several layers or artboards selected in the **Layers** panel, both commands export each one as its own file. You choose a name and place once. The first file gets that name, and the others get the same name with a number and the layer name added.
+在 **图层** 面板中选中多个图层或画板时，两条命令都会将每一项导出为单独文件。你只需选择一次名称与位置：第一个文件用该名称，其余文件在同名基础上加上编号与图层名。
 
-## Keep your layers
+## 保留图层
 
-Exporting makes a flat copy. To keep the layers, use **File › Save As…** with **PSD Document** or **PhotoCraft**; see [Open and save files](open-and-save-files.md).
+导出得到的是平面副本。若要保留图层，请用 **文件 › 另存为…** 并选择 **PSD 文档** 或 **PhotoCraft**；参见 [打开与保存文件](open-and-save-files.md)。

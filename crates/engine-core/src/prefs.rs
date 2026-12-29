@@ -758,7 +758,7 @@ impl Default for Interface {
             full_screen_canvas_border: CanvasBorder::None,
             artboards_canvas_border: CanvasBorder::Line,
             ui_scale: UiScale::Auto,
-            language: "auto".into(),
+            language: "zh-hans".into(),
             ui_font_size: UiFontSize::Small,
             show_channels_in_color: false,
             dynamic_color_sliders: true,

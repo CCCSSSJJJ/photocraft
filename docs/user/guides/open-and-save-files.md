@@ -1,32 +1,32 @@
 ---
-title: Open and save files
-description: Open a PSD or other image in PhotoCraft, and save it with its layers or as a flat copy.
+title: 打开与保存文件
+description: 在 PhotoCraft 中打开 PSD 或其他图像，并以带图层方式或平面副本保存。
 order: 10
 verified: 0.8.2
 ---
 
-Open a file with **File › Open…** and keep your layers with **File › Save As…**, choosing **PSD Document** or **PhotoCraft** as the type. Formats such as PNG and JPEG are flat: they hold one image with no layers.
+用 **文件 › 打开…** 打开文件，再用 **文件 › 另存为…** 并选择类型为 **PSD 文档** 或 **PhotoCraft** 以保留图层。PNG、JPEG 等格式是平面的：只保存一张没有图层的图像。
 
-## Open a file
+## 打开文件
 
-1. Choose **File › Open…**.
-2. Pick your file. The type menu in the dialog offers **All Formats**, **PhotoCraft**, **OpenRaster**, **Krita**, **SVG** and **Paint.NET**.
-3. Confirm in the dialog.
+1. 选择 **文件 › 打开…**。
+2. 选择文件。对话框中的类型菜单提供 **所有格式**、**PhotoCraft**、**OpenRaster**、**Krita**、**SVG** 与 **Paint.NET**。
+3. 在对话框中确认。
 
-You can also reopen a recent file from **File › Open Recent**. On Linux under Wayland, dropping a file on the window does not work yet; see [Install PhotoCraft](../getting-started/install.md).
+也可从 **文件 › 打开最近的文件** 重新打开。Linux 在 Wayland 下尚不支持把文件拖到窗口；参见 [安装 PhotoCraft](../getting-started/install.md)。
 
-PhotoCraft opens PSD and PSB (including 16-bit, 32-bit, CMYK and Lab files), layered TIFF, Paint.NET (`.pdn`), OpenRaster (`.ora`), SVG, and the flat formats PNG, JPEG, TIFF, WebP, GIF, BMP, TGA, ICO, QOI, PNM, PCX, OpenEXR, Radiance HDR and FITS. Krita files (`.kra`) open as one image layer made from the picture Krita saved, without Krita's layers. HEIC and HEIF photos from iPhone and Mac open too, read only, and so do camera raw files such as DNG, CR2, CR3, NEF and ARW. It can also open Affinity files (`.af`, `.afphoto`, `.afdesign`, `.afpub`), read only; PhotoCraft cannot save Affinity files. Anything it cannot match exactly, such as layer effects and adjustments, is approximated or left out and PhotoCraft shows a warning.
+PhotoCraft 可打开 PSD 与 PSB（含 16 位、32 位、CMYK 与 Lab）、分层 TIFF、Paint.NET（`.pdn`）、OpenRaster（`.ora`）、SVG，以及平面格式 PNG、JPEG、TIFF、WebP、GIF、BMP、TGA、ICO、QOI、PNM、PCX、OpenEXR、Radiance HDR 与 FITS。Krita 文件（`.kra`）会按 Krita 保存的画面打开为单个图像图层，不含 Krita 图层。也可只读打开 iPhone 与 Mac 的 HEIC/HEIF，以及 DNG、CR2、CR3、NEF、ARW 等相机原始文件。还可只读打开 Affinity 文件（`.af`、`.afphoto`、`.afdesign`、`.afpub`）；PhotoCraft 不能保存 Affinity 文件。无法精确匹配的内容（如部分图层效果与调整）会被近似或省略，并显示警告。
 
-## Save with layers
+## 带图层保存
 
-1. Choose **File › Save As…**.
-2. Pick **PSD Document** (`.psd` or `.psb`) to share the file with Photoshop, or **PhotoCraft** (`.pcraft`) for PhotoCraft's own format.
-3. Name the file and save.
+1. 选择 **文件 › 另存为…**。
+2. 选择 **PSD 文档**（`.psd` 或 `.psb`）以便与 Photoshop 共享，或选择 **PhotoCraft**（`.pcraft`）使用自有格式。
+3. 命名并保存。
 
-After that, **File › Save** saves into the same file. **File › Save a Copy…** saves a copy under a new name. While a large file saves, the status bar and the tab title show "Saving" with a percentage.
+之后 **文件 › 存储** 会写入同一文件。**文件 › 存储为副本…** 以新名称保存副本。保存大文件时，状态栏与标签标题会显示带百分比的“正在保存”。
 
-The **Save As…** dialog also lists OpenRaster, PNG, JPEG, WebP, TIFF, Targa, OpenEXR and FITS. **File › Save** on an opened JPEG keeps its quality, and on a WebP keeps it lossy or lossless. Check the file extension in the name box: PhotoCraft writes the format that the extension names. If you want a flat PNG or JPEG with a size and quality preview, use [Export an image](export-an-image.md) instead.
+**另存为…** 对话框还列出 OpenRaster、PNG、JPEG、WebP、TIFF、Targa、OpenEXR 与 FITS。对已打开的 JPEG 使用 **文件 › 存储** 会保留其质量；对 WebP 会保留有损或无损设置。请检查名称框中的扩展名：PhotoCraft 按扩展名写入对应格式。若需要带尺寸与质量预览的平面 PNG 或 JPEG，请改用 [导出图像](export-an-image.md)。
 
-## Good to know
+## 须知
 
-Saving a PSD again keeps the layers and the rendered result, but the file is not byte for byte the same as the one you opened. PhotoCraft rewrites image resources, layer records and the composite. It keeps parts it does not model yet instead of dropping them.
+再次保存 PSD 会保留图层与渲染结果，但文件不会与打开时逐字节相同。PhotoCraft 会重写图像资源、图层记录与合成图，并保留尚未建模的部分而不是丢弃。

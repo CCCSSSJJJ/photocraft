@@ -1,29 +1,29 @@
 ---
-title: Text moves when I start editing a PSD text layer
-description: In PhotoCraft 0.7.0, a text layer from a Photoshop file can jump when you click it with the Type tool. PhotoCraft 0.8.2 fixes the known causes; update.
+title: 开始编辑 PSD 文字图层时文字会移动
+description: 在 PhotoCraft 0.7.0 中，来自 Photoshop 文件的文字图层用文字工具点击时可能跳动。0.8.2 已修复已知原因；请更新。
 order: 20
 verified: 0.8.2
 ---
 
-Update PhotoCraft. In version 0.7.0, a text layer from a Photoshop file could jump or disappear when you started editing it. PhotoCraft 0.8.2 reads the text's styles and position the way Photoshop saved them, so the text stays where it was.
+请更新 PhotoCraft。在 0.7.0 中，来自 Photoshop 文件的文字图层在开始编辑时可能跳动或消失。PhotoCraft 0.8.2 按 Photoshop 保存的方式读取文字样式与位置，因此文字会留在原处。
 
-## Symptoms
+## 现象
 
-- You open a PSD that was made in Photoshop and click one of its text layers with the **Horizontal Type Tool**. The text shifts, often to the left, as soon as editing starts.
-- Centered text may show as left-aligned in the options bar.
-- In some files, text that you click can disappear.
+- 打开在 Photoshop 中制作的 PSD，用 **横排文字工具** 点击其中一个文字图层。一开始编辑，文字就会偏移，常常向左移。
+- 居中文字在选项栏中可能显示为左对齐。
+- 在某些文件中，点击的文字可能消失。
 
-## Fix
+## 解决办法
 
-1. Check your version with **Help › System Info…**. If it is older than 0.8.2, download the [latest release](https://github.com/storytold/photocraft/releases/latest) or update with [ArtCraft Launcher](https://getartcraft.com/docs/craft-launcher).
-2. Open the PSD again and click the text layer with the **Horizontal Type Tool**.
+1. 用 **帮助 › 系统信息…** 查看版本。若低于 0.8.2，下载 [最新发布](https://github.com/storytold/photocraft/releases/latest) 或用 [ArtCraft Launcher](https://getartcraft.com/docs/craft-launcher) 更新。
+2. 再次打开 PSD，并用 **横排文字工具** 点击文字图层。
 
-If you already saved the file in 0.7.0 after the text moved, the moved text is now in the file. Go back to your original PSD if you still have it.
+若已在 0.7.0 中于文字移动后保存过文件，移动后的文字已写入文件。若仍有原始 PSD，请回到原文件。
 
-## Why this happens
+## 原因
 
-Clicking a PSD text layer with the Type tool starts editing it, and PhotoCraft then lays the text out itself instead of showing the pixels Photoshop saved. PhotoCraft 0.7.0 read the alignment and size of each run of text only from Photoshop's default styles, and ignored part of the text position that recent Photoshop versions store. Both are fixed in 0.8.2 ([issue 3795](https://github.com/storytold/photocraft/issues/3795), [pull request 3819](https://github.com/storytold/photocraft/pull/3819)).
+用文字工具点击 PSD 文字图层会开始编辑，此时 PhotoCraft 自行排版文字，而不再显示 Photoshop 保存的像素。0.7.0 只从 Photoshop 默认样式读取每段文字的对齐与大小，并忽略了较新 Photoshop 版本存储的部分位置信息。二者均在 0.8.2 中修复（[议题 3795](https://github.com/storytold/photocraft/issues/3795)，[拉取请求 3819](https://github.com/storytold/photocraft/pull/3819)）。
 
-## Still stuck?
+## 仍无法解决？
 
-If text still moves in 0.8.2, keep a copy of the original with **File › Save a Copy…**, then report it in the [issue tracker](https://github.com/storytold/photocraft/issues) with the PSD (zipped) and the Photoshop version that saved it. You can also ask in [Discord](https://discord.gg/artcraft). See [Get help with a problem](get-help.md).
+若在 0.8.2 中文字仍会移动，请用 **文件 › 存储为副本…** 保留原件副本，然后在 [议题跟踪器](https://github.com/storytold/photocraft/issues) 报告，并附上 PSD（打成 zip）以及保存它的 Photoshop 版本。也可在 [Discord](https://discord.gg/artcraft) 询问。参见 [遇到问题时如何求助](get-help.md)。

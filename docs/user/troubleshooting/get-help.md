@@ -1,19 +1,19 @@
 ---
-title: Get help with a problem
-description: How to ask for help or file a PhotoCraft bug so it can be fixed, and what to include.
+title: 遇到问题时如何求助
+description: 如何求助或提交 PhotoCraft 缺陷以便修复，以及应包含哪些信息。
 order: 30
 verified: 0.8.2
 ---
 
-Open **Help › Report an Issue…**. It takes you to the [PhotoCraft issue tracker](https://github.com/storytold/photocraft/issues) on GitHub. You can also ask in [Discord](https://discord.gg/artcraft).
+打开 **帮助 › 报告问题…**。它会带你到 GitHub 上的 [PhotoCraft 议题跟踪器](https://github.com/storytold/photocraft/issues)。也可以在 [Discord](https://discord.gg/artcraft) 提问。
 
-## What to include
+## 应包含的内容
 
-1. What you did, step by step, and what you expected.
-2. What happened instead. A screenshot or a short video helps.
-3. Your system details. Choose **Help › System Info…**, click **Copy**, and paste the text into your message. It lists the PhotoCraft version, your operating system and processor, and your graphics adapter.
-4. The file, if one file causes it. Zip a PSD or other file and attach it. Leave it out if it contains anything private.
+1. 你逐步做了什么，以及期望发生什么。
+2. 实际发生了什么。截图或短视频会很有帮助。
+3. 系统详细信息。选择 **帮助 › 系统信息…**，点击 **复制**，把文本粘贴到消息中。其中包含 PhotoCraft 版本、操作系统与处理器，以及图形适配器。
+4. 若由某个文件引起，请附上该文件。可将 PSD 或其他文件打成 zip 后附加。若含隐私内容请勿上传。
 
-## Before you post
+## 发帖之前
 
-Search the tracker for your problem first. If someone already reported it, add your details there instead of opening a new issue. For known problems, see the other pages in [Troubleshooting](index.md).
+先在跟踪器中搜索你的问题。若已有人报告，请在原议题补充细节，而不是新开议题。已知问题见 [疑难排除](index.md) 中的其他页面。
